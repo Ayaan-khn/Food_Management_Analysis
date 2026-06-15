@@ -58,25 +58,15 @@ def hero_banner(kpis: dict) -> None:
     """, unsafe_allow_html=True)
 
 
-def kpi_card(icon: str, label: str, value: str, color: str, bg: str, sub: str = "") -> str:
-    return f"""
-    <div style="background:white;border-radius:16px;padding:22px 20px;
-                box-shadow:0 1px 3px rgba(0,0,0,0.06),0 4px 16px rgba(0,0,0,0.04);
-                border:1px solid #f1f5f9;position:relative;overflow:hidden;
-                transition:all 0.2s;height:100%">
-        <div style="position:absolute;top:0;left:0;right:0;height:3px;background:{color}"></div>
-        <div style="display:flex;align-items:flex-start;justify-content:space-between">
-            <div>
-                <div style="font-size:0.68rem;font-weight:700;color:#94a3b8;
-                            text-transform:uppercase;letter-spacing:0.1em;margin-bottom:10px">{label}</div>
-                <div style="font-size:1.9rem;font-weight:800;color:#0f172a;
-                            letter-spacing:-0.02em;line-height:1">{value}</div>
-                {f'<div style="font-size:0.75rem;color:#64748b;margin-top:6px;font-weight:500">{sub}</div>' if sub else ''}
-            </div>
-            <div style="width:44px;height:44px;border-radius:12px;background:{bg};
-                        display:flex;align-items:center;justify-content:center;
-                        font-size:1.3rem;flex-shrink:0">{icon}</div>
-        </div>
+def kpi_card(*args, **kwargs):
+    return """
+    <div style="
+        background:Navy;
+        color:white;
+        padding:20px;
+        border-radius:10px;
+    ">
+        TEST CARD
     </div>
     """
 
